@@ -1,0 +1,40 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+}
+
+
+.container {
+  position: relative;
+  width: 400px;
+  height: 200px;
+  background: green;
+
+}
+.cut{
+    position: absolute;
+  left: 50%;
+  top: -110px;              
+  width: 220px;             
+  height: 220px;
+  transform: translateX(-50%);
+  background: #f0f0f0;      
+  border-radius: 50%;
+}
+
+.circle{
+  position: absolute;
+  top: -50px;   
+  left: 50%;
+  width: 150px;
+  height: 150px;
+  transform: translateX(-50%);
+  background: orange;
+  border-radius: 50%;
+
+
+
+}
